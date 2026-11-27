@@ -1,0 +1,21 @@
+#include "Book.h"
+
+// Students will implement the Book class methods here
+
+#ifndef BOOK_H
+#define BOOK_H
+
+// Students will define the Book class here
+
+#endif // BOOK_H
+
+#include "Page.h"
+
+// Students will implement the Page class methods here
+
+#ifndef PAGE_H
+#define PAGE_H
+
+// Students will define the Page class here
+
+#endif // PAGE_H
